@@ -1,0 +1,25 @@
+class Solution {
+    public boolean canAliceWin(int n) {
+        if(n<10){
+            return false;
+        }
+        else{
+            int rem=n-10;
+            int num=9;
+            int turn=1;
+            while(rem>=num){
+                rem=rem-num;
+                num--;
+                turn++;
+            }
+            if(turn%2!=0){
+                return true;
+            }
+            else{
+                return false;
+            }
+               
+            
+        }
+    }
+}
